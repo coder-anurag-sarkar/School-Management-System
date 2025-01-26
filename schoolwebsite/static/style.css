@@ -1,0 +1,140 @@
+* {
+    box-sizing: border-box;
+}
+
+#liItem li a:hover{
+    color: orangered;
+}
+.chairemanContainer {
+    display: flex;
+    background-color: #abbaba;
+}
+
+.colchaire img {
+    width: 600px;
+    height: 500px;
+}
+
+#colchaire {
+    padding-top: 20px;
+    margin-left: 5px;
+}
+
+.chaireName h2 {
+    color: aqua;
+}
+
+.chaireMessage p {
+    text-align: center;
+    padding: 50px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.chaireMess {
+    text-align: right;
+    padding-right: 20px;
+}
+
+.youtubeLinks {
+    background-color: rgb(244, 153, 171);
+}
+
+.footer {
+    display: flex;
+    background-color: cornflowerblue;
+    color: whitesmoke;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+a {
+    text-decoration: none;
+}
+
+.loginform{
+    background-color: rgb(45, 182, 182);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.adminlogin{
+    margin-top: 150px;
+    margin-bottom: 150px;
+    margin-right: 50px;
+    padding: 15px;
+    background-color: white;
+    text-align: center;
+}
+.admintext{
+    color: blue;
+}
+.adminform input{
+    border: 1px solid #d36767;;
+    border-radius: 15px;
+    padding: 5px;
+    margin: 5px;
+}
+.erpLogin{
+    margin-top: 150px;
+    margin-bottom: 150px;
+    margin-left: 50px;
+    padding: 15px;
+    background-color: white;
+    text-align: center;
+}
+.erpform input{
+    border: 1px solid #d36767;;
+    border-radius: 15px;
+    padding: 5px;
+    margin: 5px;
+}
+.usertext{
+    color: blue;
+}
+.submit{
+    color: #fb0dcf;
+    background-color: rgb(165, 219, 50);
+    padding: 15px 20px;
+    margin: 15px;
+    border-radius: 15px;
+}
+
+
+small {
+    text-align: center;
+    background-color: #abbaba;
+    color: #000;
+}
+
+@media (max-width: 599px) {
+    .chairemanContainer {
+        display: inline;
+    }
+
+    .chaireText {
+        background-color: aliceblue;
+        text-align: center;
+    }
+    .card {
+        width: 100%;
+    }
+
+    .footer {
+        display: inline;
+        background-color: cornflowerblue;
+        text-align: center;
+    }
+}
+
+@media (min-width: 600px) {
+
+    .cardContainer {
+        display: flex;
+    }
+
+    .card {
+        width: 25%;
+    }
+}
+

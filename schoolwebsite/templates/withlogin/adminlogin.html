@@ -1,0 +1,36 @@
+{% extends "loginbase.html" %}
+
+{% block body %}
+<div class="bodycontaint">
+    <div class="optionlist">
+        <div class="card" style="width: 18rem;">
+            <ul class="list-group list-group-flush">
+                <a href=""><li class="list-group-item">Add new student</li></a>
+                <a href=""><li class="list-group-item">Update Student Info</li></a>
+                <a href=""><li class="list-group-item">Make student Marksheet</li></a>
+                <a href=""><li class="list-group-item">Make new notification</li></a>
+            </ul>
+        </div>
+    </div>
+
+    <form action="/adminlogin/" method="POST" enctype="multipart/form-data">
+        {% csrf_token %}
+        <div class="erpLogin">
+            <div class="erpform">
+                <h1>Add User</h1>
+                <label for="userid">User ID:</label>
+                <input type="text" name="userid" id="userid" placeholder="Enter User ID" required>
+                <br>
+                <label for="password">Password:</label>
+                <input type="password" name="password" id="password" placeholder="Enter Password" required>
+                <br>
+                <label for="image-upload">Choose an image:</label>
+                <input type="file" id="image-upload" name="image" accept="image/*">
+                <br>
+                <button type="submit">Save User</button>
+    
+            </div>
+        </div>
+    </form>
+<div>
+{% endblock body %}

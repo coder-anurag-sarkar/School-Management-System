@@ -1,0 +1,41 @@
+.navlog img{
+    width: 30px;
+    height: 30px;
+}
+
+.bodycontaint{
+    display: flex;
+    justify-content: space-between;
+}
+.carditem{
+    margin-top: 2rem;
+    margin-right: 30rem;
+}
+
+.userinfo{
+    display: flex;
+    justify-content: space-around;
+}
+.userimg img{
+    width: 100px;
+    height: 100px;
+}
+.welcome{
+    color: orangered;
+}
+.name{
+    color: blue;
+}
+.logoutbtn{
+    color: rgb(22, 218, 81);
+    text-decoration: none;
+    font-size: large;
+    font-weight: 500;
+}
+
+.logoutbtn:hover{
+    color: rgb(19, 184, 239);
+    text-decoration: none;
+    font-size: large;
+    font-weight: 500;
+}

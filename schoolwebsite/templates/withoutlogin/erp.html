@@ -1,0 +1,42 @@
+{% extends 'base.html' %}
+
+{% block title %}Erp Login{% endblock title %}
+
+{% block body %}
+<div class="loginform">
+    <form action="/erplogin/" method="post">
+        {% csrf_token %}
+        <div class="adminlogin">
+            <div class="adminform">
+                <h1 class="admintext">Admin LOGIN</h1>
+                <label for="adminname">User ID:</label>
+                <input type="text" name="adminname" id="adminname" placeholder="Enter User ID" required>
+                <br>
+                <label for="adminpassword">Password:</label>
+                <input type="password" name="adminpassword" id="adminpassword" placeholder="Enter Password" required>
+                <p style= "color: red;">{{invaliedadmin}}<p></p>
+                <button type="submit" class="submit">login</button>
+    
+            </div>
+        </div>
+    </form>
+    <form action="/erplogin/" method="post">
+        {% csrf_token %}
+        <div class="erpLogin">
+            <div class="erpform">
+                <h1 class="usertext">User LOGIN</h1>
+                <label for="userid">User ID:</label>
+                <input type="text" name="userid" id="userid" placeholder="Enter User ID" required>
+                <br>
+                <label for="password">Password:</label>
+                <input type="password" name="password" id="password" placeholder="Enter Password" required>
+                <p style= "color: red;">{{invalieduser}}<p>
+                <button type="submit" class="submit">login</button>
+    
+            </div>
+        </div>
+    </form>
+    
+</div>
+
+{% endblock body %}
