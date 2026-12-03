@@ -1,0 +1,30 @@
+{% extends "loginbase.html" %}
+
+{% block body %}
+<div class="bodycontaint">
+    <div class="optionlist">
+        <div class="card" style="width: 18rem;">
+            <ul class="list-group list-group-flush">
+                {% if userInfo.userid %}
+                    <a href="{% url 'student_attendance' userInfo.userid %}">View Attendance</a>
+                {% else %}
+                    <p>Student ID not found. Cannot load attendance.</p>
+                {% endif %}
+            </ul>
+        </div>
+    </div>
+
+    <div class="carditem">
+        <div class="userinfo">
+            <div class="userimg">
+                <img src="/media/{{userInfo.image}}" alt="userimage" style="width: 150px; height: 150px;">
+            </div>
+            <div class="aboutuser">
+                <p>Name : {{userInfo.name}}</p>
+                <p>Password : {{userInfo.password}}</p>
+                <p>Class : {{userInfo.class_Name}}</p>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock body %}

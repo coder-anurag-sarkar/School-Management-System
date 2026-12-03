@@ -29,6 +29,7 @@ urlpatterns = [
     path("logged/", include('schoolwebsite.urls')),
     path("logout/", include('schoolwebsite.urls')),
     path("adminlogin/", include('schoolwebsite.urls')),
+    path("studentmarksheet/", include('schoolwebsite.urls'))
 
 ]+ static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)
  

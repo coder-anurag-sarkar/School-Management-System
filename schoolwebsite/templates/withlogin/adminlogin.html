@@ -7,7 +7,7 @@
             <ul class="list-group list-group-flush">
                 <a href=""><li class="list-group-item">Add new student</li></a>
                 <a href=""><li class="list-group-item">Update Student Info</li></a>
-                <a href=""><li class="list-group-item">Make student Marksheet</li></a>
+                <a href="/studentmarksheet"><li class="list-group-item">Make student Marksheet</li></a>
                 <a href=""><li class="list-group-item">Make new notification</li></a>
             </ul>
         </div>
@@ -24,6 +24,39 @@
                 <label for="password">Password:</label>
                 <input type="password" name="password" id="password" placeholder="Enter Password" required>
                 <br>
+                <br>
+                <label for="name">Name:</label>
+                <input type="text" name="name" id="name" placeholder="Enter Your Name" required>
+                <br>
+                <label for="post">Post:</label>
+                <select name="post" id="post" required onchange="toggleDesignation()">
+                    <option value="#">---select your Post---</option>
+                    <option value="student"> Student </option>
+                    <option value="teacher"> Teacher </option>
+                    
+                </select>
+                <div id="designationDiv" style="display:none;">
+                    <label for="designation">Designation:</label>
+                    <select name="designation" id="designation" onchange="toggleDesignation()">
+                        <option value="#">---select designation---</option>
+                        <option value="class teacher">Class teacher</option>
+                        <option value="subject teacher">Subject teacher</option>
+                    </select>
+                </div>
+                <div id="classdiv" style="display:none;">
+                    <label for="class">Class:</label>
+                    <select name="class" id="class">
+                        <option value="#">---select class---</option>
+                        <option value="6">6</option>
+                        <option value="7">7</option>
+                        <option value="8">8</option>
+                        <option value="9">9</option>
+                        <option value="10">10</option>
+                        <option value="11">11</option>
+                        <option value="12">12</option>
+                    </select>
+                </div>
+                <br>
                 <label for="image-upload">Choose an image:</label>
                 <input type="file" id="image-upload" name="image" accept="image/*">
                 <br>
@@ -33,4 +66,30 @@
         </div>
     </form>
 <div>
+    <script>
+        function toggleDesignation() {
+            const post = document.getElementById("post").value;
+            const designationDiv = document.getElementById("designationDiv");
+            const designation = document.getElementById("designation").value;
+            const classdiv = document.getElementById("classdiv");
+        
+            // Hide all by default
+            designationDiv.style.display = "none";
+            classdiv.style.display = "none";
+
+
+            if (post === "teacher") {
+                designationDiv.style.display = "block";
+            
+            
+                if (designation === "class teacher") {
+                    classdiv.style.display = "block";
+                }
+            }
+            else if (post === "student") {
+                classdiv.style.display = "block";
+            }
+            
+        }
+        </script>
 {% endblock body %}

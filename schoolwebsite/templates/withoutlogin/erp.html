@@ -8,7 +8,7 @@
         {% csrf_token %}
         <div class="adminlogin">
             <div class="adminform">
-                <h1 class="admintext">Admin LOGIN</h1>
+                <h1 class="admintext">ADMIN LOGIN</h1>
                 <label for="adminname">User ID:</label>
                 <input type="text" name="adminname" id="adminname" placeholder="Enter User ID" required>
                 <br>
@@ -24,8 +24,28 @@
         {% csrf_token %}
         <div class="erpLogin">
             <div class="erpform">
-                <h1 class="usertext">User LOGIN</h1>
+                <h1 class="usertext">TEACHER LOGIN</h1>
+                Tick box As :<input type="radio" name="post" value="teacher" id="post">Teacher
+                <br>
                 <label for="userid">User ID:</label>
+                <input type="text" name="userid" id="userid" placeholder="Enter User ID" required>
+                <br>
+                <label for="password">Password:</label>
+                <input type="password" name="password" id="password" placeholder="Enter Password" required>
+                <p style= "color: red;">{{invalieduser}}<p>
+                <button type="submit" class="submit">login</button>
+    
+            </div>
+        </div>
+    </form>
+    <form action="/erplogin/" method="post">
+        {% csrf_token %}
+        <div class="erpLogin">
+            <div class="erpform">
+                <h1 class="usertext">STUDENT LOGIN</h1>
+                Tick box As :<input type="radio" name="post" value="student" id="post">Student
+                <br>
+                <label for="userid">User ID:</label>              
                 <input type="text" name="userid" id="userid" placeholder="Enter User ID" required>
                 <br>
                 <label for="password">Password:</label>

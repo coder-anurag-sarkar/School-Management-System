@@ -4,7 +4,7 @@
   <div class="optionlist">
   <div class="card" style="width: 18rem;">
     <ul class="list-group list-group-flush">
-      <li class="list-group-item">An item</li>
+      <a href="{% url 'attendance' %}"><li class="list-group-item">An item</li></a>
       <li class="list-group-item">A second item</li>
       <li class="list-group-item">A third item</li>
     </ul>
@@ -16,11 +16,13 @@
 <div class="carditem">
   <div class="userinfo">
     <div class="userimg">
-      <img src="/media/{{image}}" alt="userimage">
+      <img src="/media/{{userInfo.image}}" alt="userimage" style="width: 150px; height: 150px;">
     </div>
     <div class="aboutuser">
-      <p>{{userid}}</p>
-      <p>{{password}}</p>
+      <p>Name : {{userInfo.name}}</p>
+      <p>Password : {{userInfo.password}}</p>
+      <p>Class : {{userInfo.class_Name}}</p>
+      
     </div>
   </div>
 </div>
